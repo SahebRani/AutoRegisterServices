@@ -7,7 +7,7 @@
 
 
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="8.0.0" />
+    <PackageReference Include="AutoMapper" Version="15.1.1" />
     <PackageReference Include="GraphiQL" Version="1.2.0" />
     <PackageReference Include="GraphQL" Version="3.0.0-preview-1107" />
     <PackageReference Include="GraphQl.AspNetCore" Version="1.0.4.55" />
